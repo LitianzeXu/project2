@@ -35,8 +35,8 @@ const items = [
         image:"images/jewellery.png", location: "Stuido G", Instructor: "GGG"
     },
     {
-        id: *, title: "Photography", category: "Media",
+        id: 8, title: "Photography", category: "Media",
         description:"Build your photography skills and capture creative, memorable images.",
         image:"images/photography.png", location: "Stuido H", Instructor: "HHH"
     },
-]
+];
