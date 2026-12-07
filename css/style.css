@@ -1,3 +1,83 @@
+.navbar{
+    background-color: #2d6666;
+}
+
+.navbar-brand{
+    color:#dceae3;
+}
+
+.drawer{
+    background-color: #2d6666;
+}
+
+.drawer-title{
+    color: #dceae3;
+}
+
+.nav-link{
+    color:#dceae3;
+}
+
+.save{
+    color:#dceae3;
+}
+
+.footer{
+    background-color: #2d6666;
+    color:#dceae3;
+}
+
+.card{
+    background-color: #faf7f0;
+    color: #2d6666;
+}
+
+.btn-solid{
+    background-color: #2d6666;
+    color: #faf7f0;
+}
+
+.about-box{
+    background-color: #dceae3;
+    color: #2d6666;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.btn{
+    background-color: #2d6666;
+    color:#faf7f0;
+}
+
+.accordion-header{
+    background-color: #2d6666;
+    color:#faf7f0;
+}
+
+.accordion-body{
+    background-color: #faf7f0;
+    color: #2d6666;
+}
+
+.wi{
+    border: 1px solid #dceae3;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.list{
+    background-color: #dceae3;
+    color: #2d6666;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.wywl{
+    border: 1px solid #dceae3;
+    border-radius: 10px;
+    padding: 16px;
+}
+
 .sidebar{
     display: flex;
     flex-direction: column;
@@ -11,7 +91,7 @@
     grid-template-columns: repeat(2, 1fr);
     grid-auto-rows: 1fr;
     gap: 16px;
-    border: 1px solid #d8ddd8;
+    border: 1px solid #dceae3;
     border-radius: 10px;
     padding: 16px;
 }
@@ -24,5 +104,5 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    color: #123d3d;
+    color: #2d6666;
 }
