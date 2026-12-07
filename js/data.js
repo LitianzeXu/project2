@@ -1,7 +1,7 @@
 const items = [
     {
         id: 1, title: "Pottery", category: "Ceramics",
-        description:"Shape, glaze and fire your own ceramic creations in a relexed workshop.",
+        description:"Shape, glaze and fire your own ceramic creations in a relaxed workshop.",
         image:"images/pottery.png", location: "Stuido A", instructor: "AAA"
     },
     {

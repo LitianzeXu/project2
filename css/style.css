@@ -28,6 +28,7 @@
     display: flex;
     justify-content: center;
     padding: 16px;
+    margin-top: 10px;
 }
 
 .footer p{
@@ -36,7 +37,7 @@
 
 .card{
     background-color: #faf7f0;
-    color: #2d6666;
+    color: #123d3d;
 }
 
 .btn-solid{
@@ -46,7 +47,7 @@
 
 .about-box{
     background-color: #dceae3;
-    color: #2d6666;
+    color: #123d3d;
     padding: 16px;
     border-radius: 10px;
 }
@@ -63,7 +64,7 @@
 
 .accordion-body{
     background-color: #faf7f0;
-    color: #2d6666;
+    color: #123d3d;
 }
 
 .wi{
@@ -74,7 +75,7 @@
 
 .list{
     background-color: #dceae3;
-    color: #2d6666;
+    color: #123d3d;
     border-radius: 10px;
     padding: 16px;
 }
@@ -111,5 +112,5 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    color: #2d6666;
+    color: #123d3d;
 }
