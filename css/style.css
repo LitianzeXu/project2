@@ -1,1 +1,28 @@
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
 
+
+.quick-facts{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 16px;
+    border: 1px solid #d8ddd8;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.fact{
+    padding: 16px;
+    background-color: #dceae3;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #123d3d;
+}
