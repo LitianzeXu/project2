@@ -57,3 +57,13 @@ if (comments){
         charCount.textContent = comments.value.length;
     });
 }
+
+const readMoreBtn = document.querySelector("#readMoreBtn");
+const moreText = document.querySelector("#moreText");
+if (readMoreBtn){
+    readMoreBtn.addEventListener("click", () =>{
+        const isHidden = moreText.classList.toggle("d-none");
+        readMoreBtn.textContent = isHidden ? "Read More" : "Hide";
+        readMoreBtn.setAttribute("aria-expanded", !isHidden);
+    });
+}
