@@ -74,12 +74,17 @@
 
                  <div class="md:col-6">
                     <div class="form-field mb-3">
-                        <label for="gender" class="form-label">Inquiry Type</label>
+                        <label for="gender" class="form-label">Workshops</label>
                         <select class="form-control" id="gender">
-                            <option>Inquiry Type</option>
-                            <option value="1">General Inquiry</option>
-                            <option value="2">Custom Cake Order</option>
-                            <option value="3">Feedback</option>
+                            <option>Choose a workshop</option>
+                            <option value="1">Pottery</option>
+                            <option value="2">Baking</option>
+                            <option value="3">Painting</option>
+                            <option value="4">Candle Making</option>
+                            <option value="5">Floristry</option>
+                            <option value="6">Crochet</option>
+                            <option value="7">Jewellery</option>
+                            <option value="8">Photography</option>
                         </select>
                     </div>
                  </div>
@@ -87,14 +92,15 @@
                   <div class="md:col-6">
                     <div class="form-field mb-3">
                         <label for="comments" class="form-label">Comments</label>
-                        <textarea class="form-control" id="comments"></textarea>
+                        <textarea class="form-control" id="comments" maxlength="500"></textarea>
+                        <p><span id="charCount">0</span> / 500 characters</p>
                     </div>
                   </div>
 
                   <div class="md:col-6">
                     <div class="form-field mb-3 md:mt-5 md:pt-5">
                         <input type="checkbox" id="checkLabel" class="check" />
-                        <label for="checkLabel">I agree to be contacted about my inquiry.</label>
+                        <label for="checkLabel">I agree to be contacted via email.</label>
                     </div>
                   </div>
             </div>

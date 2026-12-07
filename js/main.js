@@ -49,3 +49,11 @@ themeBtn.addEventListener("click", () => {
     themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
     themeBtn.setAttribute("aria-pressed", goDark);
 });
+
+const comments = document.querySelector("#comments");
+const charCount = document.querySelector("#charCount");
+if (comments){
+    comments.addEventListener("input", () =>{
+        charCount.textContent = comments.value.length;
+    });
+}
